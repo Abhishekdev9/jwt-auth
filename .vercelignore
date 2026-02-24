@@ -1,0 +1,12 @@
+node_modules
+.git
+.env
+.env.local
+backend/node_modules
+backend/dist
+backend/coverage
+frontend/node_modules
+frontend/dist
+.next
+coverage
+*.log

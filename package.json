@@ -1,0 +1,61 @@
+{
+  "name": "jwt-auth-system",
+  "version": "1.0.0",
+  "description": "JWT Authentication System with Device Keypair Security - Full Stack Implementation",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "build": "npm run build:backend && npm run build:frontend",
+    "build:frontend": "cd frontend && npm run build",
+    "build:backend": "cd backend && npm run build",
+    "test": "npm run test:backend && npm run test:frontend",
+    "test:frontend": "cd frontend && npm test",
+    "test:backend": "cd backend && npm test",
+    "test:watch": "concurrently \"npm run test:backend -- --watch\" \"npm run test:frontend -- --watch\"",
+    "test:unit": "npm run test:unit:backend && npm run test:unit:frontend",
+    "test:unit:frontend": "cd frontend && npm run test:unit",
+    "test:unit:backend": "cd backend && npm run test:unit",
+    "test:property": "npm run test:property:backend && npm run test:property:frontend",
+    "test:property:frontend": "cd frontend && npm run test:property",
+    "test:property:backend": "cd backend && npm run test:property",
+    "test:coverage": "npm run test:coverage:backend && npm run test:coverage:frontend",
+    "test:coverage:frontend": "cd frontend && npm run test:coverage",
+    "test:coverage:backend": "cd backend && npm run test:coverage",
+    "test:ci": "npm run test:ci:backend && npm run test:ci:frontend",
+    "test:ci:frontend": "cd frontend && npm run test:ci",
+    "test:ci:backend": "cd backend && npm run test:ci",
+    "lint": "npm run lint:backend && npm run lint:frontend",
+    "lint:frontend": "cd frontend && npm run lint",
+    "lint:backend": "cd backend && npm run lint",
+    "lint:fix": "npm run lint:frontend -- --fix && npm run lint:backend -- --fix",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "clean": "rm -rf frontend/node_modules frontend/dist backend/node_modules backend/dist node_modules",
+    "start": "cd backend && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "keywords": [
+    "jwt",
+    "authentication",
+    "security",
+    "cryptography",
+    "device-keypair",
+    "challenge-response",
+    "typescript",
+    "react",
+    "express"
+  ],
+  "author": "JWT Auth System",
+  "license": "MIT"
+}
